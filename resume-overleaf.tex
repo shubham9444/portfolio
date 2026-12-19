@@ -1,0 +1,200 @@
+%-------------------------
+% Resume in Latex
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,10pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.19in}
+\addtolength{\topmargin}{-.7in}
+\addtolength{\textheight}{1.4in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-6pt}\color{NavyBlue}\scshape\raggedright\large\bfseries
+}{}{}{}[\color{NavyBlue}\titlerule \vspace{-6pt}]
+
+% Ensure that generated PDF is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-3pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textbf{\small #2} \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{1.001\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & \textbf{\small #2}\\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeItemListStart}{\begin{itemize}[label=\textbullet]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%-------------------------------------------
+% HEADER
+%-------------------------------------------
+\begin{center}
+    {\Huge \scshape Shubham Vaghela} \\ \vspace{3pt}
+{\large \textbf{Java Full Stack Developer $|$ Spring Boot $|$ Angular $|$ Microservices}} \\ \vspace{4pt}
+    \href{tel:917487924547}{\color{Blue}\underline{+91 7487924547}} ~$|$~
+    \href{mailto:shubhamvaghela141102@gmail.com}{\color{Blue}\underline{shubhamvaghela141102@gmail.com}} ~$|$~
+    \href{https://www.linkedin.com/in/YOUR-LINKEDIN-ID/}{\color{Blue}\underline{LinkedIn}} ~$|$~
+    \href{https://github.com/YOUR-GITHUB-ID}{\color{Blue}\underline{GitHub}} ~$|$~
+    \href{https://YOUR-PORTFOLIO-URL}{\color{Blue}\underline{Portfolio}}
+    \vspace{-4pt}
+\end{center}
+
+%-----------PROFESSIONAL SUMMARY-----------
+\vspace{6pt}
+\section{Professional Summary}
+\vspace{0pt}
+\small{
+\textbf{Java Full Stack Developer} with \textbf{2+ years} of experience building enterprise applications using \textbf{Java, Spring Boot, Spring Security, Angular, and Microservices}. Experienced in secure \textbf{REST API} development, \textbf{JWT Authentication}, SQL databases, and event-driven design with \textbf{Kafka and Redis}. Currently delivering HRMS solutions for an international client at TCS, and building full stack projects with \textbf{Docker and Spring AI}.
+}
+\vspace{-4pt}
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+\vspace{3pt}
+\begin{itemize}[leftmargin=0.15in, label={}]
+\small{\item{
+
+\textbf{Languages: } Java 8/21, SQL, JavaScript, HTML5, CSS3
+
+
+\textbf{Backend: } Spring Boot, Spring MVC, Spring Security, Spring Data JPA, Spring AI, REST APIs, Microservices, ZK Framework
+
+
+\textbf{Frontend: } Angular, HTML5, CSS3
+
+
+\textbf{Security: } JWT Authentication, Role-Based Access Control (RBAC)
+
+
+\textbf{Databases \& Messaging: } MySQL, Microsoft SQL Server, Redis, Kafka, Flyway
+
+
+\textbf{Core Concepts: } OOP, Collections, Multithreading, Java 8 Streams and Lambdas, Exception Handling, Indexing, Transactions
+
+
+\textbf{Tools \& DevOps: } Git, GitHub, Docker, Postman, Eclipse, VS Code, TortoiseSVN
+}}
+\end{itemize}
+\vspace{-10pt}
+
+%-----------EXPERIENCE-----------
+\section{Professional Experience}
+\vspace{-3pt}
+\resumeSubHeadingListStart
+
+\resumeProjectHeading
+{\textbf{Tata Consultancy Services (TCS)} $|$ \emph{\textbf{System Engineer}}}{August 2024 -- Present}
+\vspace{-5pt}
+\resumeItemListStart
+  \resumeItem{Develop and maintain enterprise \textbf{HRMS applications} for an international client using \textbf{Java, Spring Boot, and the ZK Framework}.}
+  \resumeItem{Built the \textbf{E-Payslip Generation module} end to end on the backend, implementing the business logic that automates employee payslip generation and reduces manual effort.}
+  \resumeItem{Developed backend features following the \textbf{Controller--Service--Repository pattern}, keeping code modular, maintainable and easy to extend.}
+  \resumeItem{Write and optimise \textbf{SQL queries} in \textbf{Microsoft SQL Server} to support HRMS modules, ensuring accurate and reliable payroll and employee data.}
+  \resumeItem{Analysed requirements with business and cross-functional teams, and converted them into working, production-ready features.}
+  \resumeItem{Troubleshot production and UAT issues, performed root-cause analysis and delivered timely fixes to keep HRMS workflows running smoothly.}
+  \resumeItem{Worked in \textbf{Agile sprints}, took part in code reviews, and used \textbf{Git and SVN} for version control and team collaboration.}
+
+\resumeItemListEnd
+\vspace{3pt}
+
+\resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+\section{Key Projects}
+\vspace{-2pt}
+\resumeSubHeadingListStart
+
+\resumeProjectHeading
+{\textbf{Employee Management System} $|$ \emph{Java 8, Spring Boot, Spring Security, JWT, Angular, MySQL, Kafka, Redis, Docker}}{\href{https://YOUR-EMS-LIVE-DEMO-URL}{\color{Blue}\underline{Live Demo}}}
+\vspace{6pt}
+\resumeItemListStart
+  \resumeItem{Designed a \textbf{microservices platform} of three Spring Boot services (Auth, Employee, Department), each with its own \textbf{MySQL} database, communicating over REST with role-based access for Admin and Employee.}
+  \resumeItem{Implemented \textbf{JWT authentication} with Spring Security, including admin-approved registration, forced password reset and an employee change-request workflow with full audit history.}
+  \resumeItem{Improved performance with \textbf{Redis caching}, used \textbf{Kafka} for asynchronous approval and audit events, and deployed the \textbf{Dockerised} app with an \textbf{Angular} dashboard on Render.}
+\resumeItemListEnd
+\vspace{3pt}
+
+\resumeProjectHeading
+{\textbf{AI SQL Query Generator} $|$ \emph{Java 21, Spring Boot, Spring AI, Angular, MySQL, JWT, Docker}}{\href{https://YOUR-SQL-GENERATOR-LIVE-DEMO-URL}{\color{Blue}\underline{Live Demo}}}
+\vspace{6pt}
+\resumeItemListStart
+  \resumeItem{Developed an \textbf{AI-powered text-to-SQL application} that converts plain English into MySQL SELECT, INSERT, UPDATE and DELETE queries with short explanations, using \textbf{Spring AI} and OpenRouter models.}
+  \resumeItem{Added AI-based schema-name suggestions and built an \textbf{Angular} standalone-component UI.}
+  \resumeItem{Secured REST APIs with \textbf{Spring Security and JWT}, and managed schema versions with \textbf{Flyway} migrations.}
+\resumeItemListEnd
+\vspace{3pt}
+
+\resumeSubHeadingListEnd
+
+%-----------CERTIFICATIONS-----------
+\section{Certifications}
+\vspace{1pt}
+\small{
+
+Claude Certified Developer -- Foundation ~$|$~ Claude Certified Associate -- Foundation
+}
+\vspace{-3pt}
+
+%-----------EDUCATION-----------
+\section{Education}
+\vspace{1pt}
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {L.D. College of Engineering}{2020 -- 2024}
+    {Bachelor of Engineering in Information Technology $|$ \textbf{CGPA: 8.2 / 10}}{Ahmedabad, Gujarat}
+\resumeSubHeadingListEnd
+
+\end{document}
